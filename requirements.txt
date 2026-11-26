@@ -1,0 +1,4 @@
+Django>=4.2,<6.0
+djangorestframework>=3.14
+# Only needed if you run against MySQL:
+# mysqlclient>=2.2
